@@ -1,0 +1,15 @@
+/* Ortak renkler ve yazı tipi */
+body { margin: 0; font-family: 'Poppins', sans-serif; background: #f7f1e3; color: #2d2a32; }
+.menu { display: flex; justify-content: center; gap: 2rem; background: #2d2a32; padding: 1rem; }
+.menu a { color: #f7f1e3; text-decoration: none; }
+.menu a:hover, .menu a.aktif { color: #f4a261; }
+main { max-width: 960px; margin: 2rem auto; padding: 0 1rem; text-align: center; }
+h1 { color: #b5523b; }
+ul { list-style-position: inside; padding: 0; }
+.urunler { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; }
+.urun { background: #fff; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,.12); width: 260px; padding: 1rem; }
+.urun img { width: 100%; border-radius: 8px; }
+.fiyat { font-weight: 600; color: #2a9d8f; }
+input, textarea { display: block; width: 100%; box-sizing: border-box; margin: .5rem 0; padding: .6rem; border: 1px solid #ccc; border-radius: 6px; }
+button { background: #b5523b; color: #fff; border: 0; border-radius: 6px; padding: .7rem 1.4rem; cursor: pointer; }
+footer { text-align: center; padding: 1.5rem; color: #777; }
